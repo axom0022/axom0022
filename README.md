@@ -1,7 +1,7 @@
 I am Axom, This is my main GitHub account. 
 
 
-[[
+[[......................................
 - ≈≈Programmer
 - ≈≈3D Modeler
 - ≈≈Computer Scientist
@@ -9,7 +9,7 @@ I am Axom, This is my main GitHub account.
 - ≈≈IT Specialist
 - ≈≈UI/UX Designer
 - ≈≈Game Dev
-          ]]
+......................................]]
 
 check out my GitHub account for my creations!! 
 
