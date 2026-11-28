@@ -1,16 +1,24 @@
-## Hi there 👋
+I am Axom, This is my main GitHub account. 
 
-<!--
-**axom0022/axom0022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+[[
+≈≈► Programmer
+  ≈≈► 3D Modeler
+    ≈≈► Computer Scientist
+      ≈≈► Reverse Engineer
+    ≈≈► IT Specialist
+  ≈≈► UI/UX Designer
+≈≈► Game Dev
+]]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+check out my GitHub account for my creations!! 
+
+other GitHub accounts :
+>> https://GitHub.com/axomtools
+>> https://GitHub.com/axomwebsites
+
+My YouTube Channel :
+>> https://youtube.com/@axos0022
+
+My Discord Server :
+>> https://discord.gg/Sps39CydcZ
