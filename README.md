@@ -10,7 +10,7 @@ I am Axom, This is my main GitHub account.
 - ≈≈Game Dev
 
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=400&size=20&duration=2500&pause=500&color=FFFFFF&center=true&vCenter=true&width=400&lines=Computer+Scientist;Reverse+Engineer;IT+Specialist;UI+UX+Designer;Game+Dev;3D+Modeler;Programmer" alt="Typing SVG" /> 
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=400&size=20&duration=2500&pause=500&color=FFFFFF&center=true&vCenter=true&width=400&lines=Computer+Scientist;Reverse+Engineer;IT+Specialist;UI%2FUX+Designer;Game+Dev;3D+Modeler;Programmer" alt="Typing SVG" /> 
 
 check out my GitHub account for my creations!! 
 
