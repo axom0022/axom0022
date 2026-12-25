@@ -8,7 +8,7 @@ I am Axom, This is my main GitHub account.
 - ≈≈IT Specialist
 - ≈≈UI/UX Designer
 - ≈≈Game Dev
-<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=400&size=20&duration=2500&pause=500&color=FFFFFF&center=true&vCenter=true&width=400&lines=Reverse+Engineer;Security+Researcher;Tech+Mastering;Social+Engineering" alt="Typing SVG" />
+              <img src="https://readme-typing-svg.herokuapp.com?     font=Inter&weight=400&size=20&duration=2500&pause=500&color=FFFFFF&center=true&vCenter=true&width=400&lines=Reverse+Engineer;Security+Researcher;Tech+Mastering;Social+                Engineering" alt="Typing SVG" />
 
 check out my GitHub account for my creations!! 
 
